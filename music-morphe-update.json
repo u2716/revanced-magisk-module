@@ -1,6 +1,6 @@
 {
-  "version": "v9.35.54 (patches 2.6.0.mpp)",
-  "versionCode": 374,
-  "zipUrl": "https://github.com/u2716/revanced-magisk-module/releases/download/374/music-morphe-module-v9.35.54-arm64-v8a.zip",
+  "version": "v9.35.54 (patches 2.7.0.mpp)",
+  "versionCode": 375,
+  "zipUrl": "https://github.com/u2716/revanced-magisk-module/releases/download/375/music-morphe-module-v9.35.54-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/u2716/revanced-magisk-module/update/build.md"
 }
